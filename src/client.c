@@ -117,7 +117,7 @@ int ilm_client_alloc_pollfd(struct pollfd **poll_fd, int *num)
 
 	*poll_fd = malloc(sizeof(struct pollfd) * (client_num + 1));
 	if (!*poll_fd) {
-		ilm_log_err("Cannot allcoate pollfd array\n");
+		ilm_log_err("Cannot allocate pollfd array\n");
 		ret = -1;
 		goto out;
 	}

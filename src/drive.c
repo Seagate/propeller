@@ -210,7 +210,7 @@ int ilm_read_parttable_id(char *dev, uuid_t *uuid)
 
 	root_tab = blkid_partlist_get_table(ls);
 	if (!root_tab) {
-		ilm_log_err("doesn't contains any partition table %s", dev);
+		ilm_log_err("doesn't contain any partition table %s", dev);
 		return -1;
 	}
 

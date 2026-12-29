@@ -109,7 +109,7 @@ struct _raid_thread {
  * Every IDM drive's state machine is maintained as below:
  *
  *                          ---------+----------------+
- *                          |        | Other failres  |
+ *                          |        | Other failures |
  *    Fail to break         V        | when lock      |
  *           +------->  IDM_INIT  ---+                |
  *           |             |   ^                      |
@@ -157,7 +157,7 @@ struct _raid_state_transition state_transition[] = {
 	},
 
 	/*
-	 * The idm has been acquired successfully before, but for some reaons
+	 * The idm has been acquired successfully before, but for some reason
 	 * (e.g. the host lost connection with drive and reconnect again) the
 	 * host tries to acquire it again and the host's membership isn't
 	 * expired.  So it reports the error -EAGAIN.
@@ -564,7 +564,7 @@ static int _raid_state_find_op(int state, int func)
 		break;
 	}
 
-	ilm_log_dbg("%s: state=%s(%d) orignal op=%s(%d) op=%s(%d)",
+	ilm_log_dbg("%s: state=%s(%d) original op=%s(%d) op=%s(%d)",
 		    __func__, _raid_state_str(state), state,
 		    _raid_op_str(func), func,
 		    _raid_op_str(op), op);
@@ -804,7 +804,7 @@ static void *idm_raid_thread(void *data)
 
 		poll_fd = malloc(sizeof(struct pollfd) * process_num);
 		if (!poll_fd) {
-			ilm_log_err("[raid_thread=%p] cannot allcoate pollfd",
+			ilm_log_err("[raid_thread=%p] cannot allocate pollfd",
 				    raid_th);
 			return NULL;
 		}
@@ -829,7 +829,7 @@ static void *idm_raid_thread(void *data)
 				continue;
 #else
 			/*
-			 * Emulate asnyc operation, simply set response for
+			 * Emulate async operation, simply set response for
 			 * all FDs
 			*/
 			for (i = 0; i < num; i++)
@@ -1366,7 +1366,7 @@ int idm_raid_convert_lock(struct ilm_lock *lock, char *host_id, int mode)
 
 	/*
 	 * Always return success when the mode is demotion, if it fails to
-	 * acheive majority with demotion, set the flag 'convert_failed'
+	 * achieve majority with demotion, set the flag 'convert_failed'
 	 * so disallow to convert mode anymore, this can avoid further mess.
 	 */
 	if (lock->mode == IDM_MODE_EXCLUSIVE && mode == IDM_MODE_SHAREABLE) {
@@ -1460,7 +1460,7 @@ int idm_raid_read_lvb(struct ilm_lock *lock, char *host_id,
 			 * mutex but this prior host has no chance to update VB
 			 * into drive due to drive failures.
 			 *
-			 * To safely reslove this issue, set a reserved value
+			 * To safely resolve this issue, set a reserved value
 			 * -1ULL and pass it to lvmlockd; lvmlockd will handle
 			 * this special value to force invalidating metadata.
 			 */

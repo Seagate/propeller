@@ -52,12 +52,12 @@ vgchange --lock-type none --lockopt force  TESTVG1
 vgremove TESTVG1
 ```
 
-[1] vgremove command compliants the storage errors, here need to note
+[1] vgremove command complains about the storage errors, here need to note
 that it reports the error for 'sanlock leases', this is hard-coded in
 LVM locking lib which assumes all IO related failures are only caused
 by sanlock.
 
-## Case 2: half brain issue for activaing volume group (VG)
+## Case 2: half brain issue for activating volume group (VG)
 
 After a logical volume has been created, if drives fail, this also might
 lead to half brain issue.
@@ -98,7 +98,7 @@ global_filter = [ "a|.*|" ]
 
 Alternatively, if we can more strict global filter as below, which only
 allows device 'TESTPV*' to be used, for this case, after TESTPV1 is
-unmapped, the path string '[unknown]' will passed to lock manager and
+unmapped, the path string '[unknown]' will be passed to lock manager and
 the IDM lock manager has no chance to find corresponding SCSI device
 node (e.g. /dev/sg2).  So finally this leads to half brain failure.
 
@@ -130,7 +130,7 @@ corresponding SCSI generic node with below sequence:
 - Firstly, we need to find the backend block device for the mapper; for
   example, '/dev/mapper/TESTVP1' is mapped on the top of hardware
   partition '/dev/sda2', so we need to firstly find out the device
-  'sda2' is the backend devic for mapper 'TESTPV1'.
+  'sda2' is the backend device for mapper 'TESTPV1'.
 
 - Secondly, we need to find the mapping between the block device and
   its associated SCSI generic node (let's say '/dev/sg2').

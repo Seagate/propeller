@@ -12,7 +12,7 @@ automatic mode using **pytest** (or **py.test**).
 
 ### Environment
 Before running any test cases, you will need to configure the environment.
-Whether you are using manua; or automatic testing,
+Whether you are using manual or automatic testing,
 this will configure the environment variables:
 
     $ cd /path/to/propeller/test
@@ -264,7 +264,7 @@ version number (currently 529):
 ```
 
 Since the LVM testing is dependent on the IDM locking manager, you will need to
-prepare a clean enviornment for LVM testing.
+prepare a clean environment for LVM testing.
 
 ```
   # If lvmlockd contains any existing lockspace, it can only be killed with '-9'.

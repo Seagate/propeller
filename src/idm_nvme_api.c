@@ -134,7 +134,7 @@ void nvme_idm_async_free_result(uint64_t handle)
 }
 
 /**
- * nvme_idm_async_get_result - Retreive the result for normal async operations.
+ * nvme_idm_async_get_result - Retrieve the result for normal async operations.
  *
  * @handle:      NVMe request handle for the previously sent NVMe cmd.
  * @result:      Returned result (0 or -ve value) for the previously sent NVMe
@@ -499,7 +499,7 @@ int nvme_idm_async_lock_renew(char *lock_id, int mode, char *host_id,
 }
 
 /**
- * nvme_idm_async_read_lock_count - Asynchrnously read the lock count for
+ * nvme_idm_async_read_lock_count - Asynchronously read the lock count for
  * an IDM.
  * This command only issues the request.  It does NOT retrieve the data.
  * The desired data is returned during a separate call to
@@ -709,9 +709,9 @@ int nvme_idm_get_fd(uint64_t handle)
 }
 
 /**
- * nvme_idm_read_version -  This function retreives a version from
+ * nvme_idm_read_version -  This function retrieves a version from
  * the drive firmware.
- * However, it is important to note that the retreived version represents
+ * However, it is important to note that the retrieved version represents
  * the minimum IDM Specification version that the loaded drive firmware
  * supports. (NOT the version of this service software)
  * This function will then compare this retrieved version against a minimum
@@ -974,7 +974,7 @@ EXIT_FAIL:
 }
 
 /**
- * nvme_idm_sync_read_lock_count - Synchrnously read the lock count for an IDM.
+ * nvme_idm_sync_read_lock_count - Synchronously read the lock count for an IDM.
  *
  * @lock_id:    Lock ID (64 bytes).
  * @host_id:    Host ID (32 bytes).

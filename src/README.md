@@ -35,7 +35,7 @@ Loop Until Shutdown
 ## client.c/client.h
 This handles client requests by setting up a listener on start-up. Clients that connect are added to a global list of client structs.
 https://github.com/brandonohare/propeller/blob/32c06a6a51914ce00e2f38b7120d7d301d6a221c/src/client.h#L18-L27
-Once the clients are part of the global list, their states can updated and requests they send can be handled and results sent back to the correct file descriptors.
+Once the clients are part of the global list, their states can be updated and requests they send can be handled and results sent back to the correct file descriptors.
 
 We start off by adding a client to the list, with a function to be handled: ilm_client_connect().
 ```mermaid

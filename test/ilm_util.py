@@ -31,7 +31,7 @@ def start_daemon():
 
 def wait_for_daemon(timeout):
     """
-    Wait until deamon is accepting connections
+    Wait until daemon is accepting connections
     """
     deadline = time.time() + timeout
     path = os.path.join(os.environ["ILM_RUN_DIR"], "main.sock")

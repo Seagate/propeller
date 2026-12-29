@@ -119,7 +119,7 @@ int main(void)
 
 	ret = wait_for_notify();
 	if (ret == 0) {
-		printf("wait_for_notify: Recieved notification\n");
+		printf("wait_for_notify: Received notification\n");
 	} else {
 		printf("wait_for_notify: FAIL: %d\n", ret);
 		exit(-1);

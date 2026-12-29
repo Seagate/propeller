@@ -184,7 +184,7 @@ int ani_send_cmd(struct idm_nvme_request *request_idm, unsigned long ctrl)
 
 	cmd = (struct nvme_passthru_cmd *)calloc(1, sizeof(*cmd));
 	if (!cmd){
-		ilm_log_err("%s: cmd calloc fai: drive %s", __func__, drive);
+		ilm_log_err("%s: cmd calloc fail: drive %s", __func__, drive);
 		ret = -ENOMEM;
 		goto EXIT;
 	}

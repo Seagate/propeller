@@ -748,7 +748,7 @@ int idm_drive_destroy_lock_async(char *lock_id, int mode, char *host_id,
 }
 
 /**
- * idm_drive_get_fd - Helper function to retrive the device file
+ * idm_drive_get_fd - Helper function to retrieve the device file
  * descriptor from an existing device request handle.
  *
  * @drive:	Drive path name.
@@ -774,9 +774,9 @@ int idm_drive_get_fd(char *drive, uint64_t handle)
  * The IDM unit tests are run WITHOUT starting the ilm_seagate service.
  * The unit tests call directly into the idm_api.so lib.
  * As a result, things like ilm_log... are NOT running and the ANI thread
- * pools are NOT intialized (like they would be at service strtup)
+ * pools are NOT initialized (like they would be at service startup)
  * This code allows for them to be manually init'ed\destroy'ed in the unit
- * test environ.  In particluar, the ANI MUST be setup to function properly
+ * test environ.  In particular, the ANI MUST be setup to function properly
  * during async calls.
  *
  * Returns zero or a -1 error

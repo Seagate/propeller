@@ -27,7 +27,7 @@ The SWIG library must be installed from source to bypass CentOS 7 repository:
 ```
 
 If any problems are encountered during swig installation, please refer to the
-swig website for troublesooting details.
+swig website for troubleshooting details.
 ```
     https://www.swig.org
 ```
