@@ -31,7 +31,7 @@
   metadata-full.sh
 ```
 
-## Comparision with sanlock lock manager
+## Comparison with sanlock lock manager
 
 There have 8 cases in LVM which cannot pass with IDM lock manager,
 for more confidence, below is the checking for these 8 cases with

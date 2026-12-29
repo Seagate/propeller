@@ -1335,7 +1335,7 @@ int idm_drive_async_result(uint64_t handle, int *result)
 			*result = async->result;
 			free(async);
 			pthread_mutex_unlock(&idm_async_list_mutex);
-			ilm_log_dbg("%s: foudn async result", __func__);
+			ilm_log_dbg("%s: found async result", __func__);
 			return 0;
 		}
 	}

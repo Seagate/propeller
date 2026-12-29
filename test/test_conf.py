@@ -7,7 +7,7 @@ Instructions for setting device paths:
         For SCSI, use the 'sd' 'dev' path (e.g.: /dev/sdb)
         For NVMe, use the /dev/nvmeXnY path (e.g.: /dev/nvme0n1)
     For RAW_DEVICEX:
-        For SCSI, use the cooresponding 'sg' 'dev' path (e.g.: /dev/sg1) for a given BLK_DEVICE path.
+        For SCSI, use the corresponding 'sg' 'dev' path (e.g.: /dev/sg1) for a given BLK_DEVICE path.
         For NVMe, use SAME PATH used in BLK_DEVICE path
 
 The default device paths below are intended to be nonsense.

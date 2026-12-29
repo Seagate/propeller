@@ -41,7 +41,7 @@ propeller/src/libseagate_ilm.pc:
   package configuration file
 
 
-## Comparision with sanlock
+## Comparison with sanlock
 
 #SCF-B 2.0
 Filtering: language

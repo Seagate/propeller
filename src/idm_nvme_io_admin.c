@@ -69,11 +69,11 @@ int nvme_admin_identify(char *drive, struct nvme_id_ctrl *id_ctrl)
 // STATIC FUNCTIONS
 ////////////////////////////////////////////////////////////////////////////////
 /**
- * _gen_nvme_cmd_identify - Setup the NVMe ADmin command struct for Identify
+ * _gen_nvme_cmd_identify - Setup the NVMe Admin command struct for Identify
  * Controller (opcode=0x6)
  *
  * @cmd_admin:          NVMe Admin Command struct to fill
- * @id_ctrl: NVMe Admin Commmand data struct.
+ * @id_ctrl: NVMe Admin Command data struct.
  *                      This is the cmd output destination.
  *
  */

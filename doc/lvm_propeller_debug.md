@@ -43,8 +43,8 @@ needs to be specified. '-S 7' means to output verbose log to syslog.
   seagate_ilm -l 0 -L 7 -E 7 -S 7
 ```
 
-To enable the syslog for lvmlockd, the option '-S' need to specified,
-'-S 7' means to output verblose log (include DEBUG level) to syslog.
+To enable the syslog for lvmlockd, the option '-S' needs to be specified,
+'-S 7' means to output verbose log (include DEBUG level) to syslog.
 
 ```
   lvmlockd -g idm -S 7
@@ -140,7 +140,7 @@ Or add the below line into the file /etc/sysctl.conf:
 
 # File descriptor leak
 
-If the system reports the file descriptor exceeds the limiation, we can
+If the system reports the file descriptor exceeds the limitation, we can
 use strace to check file descriptor leaking:
 ```
   # strace ./src/seagate_ilm -D 1 -l 0 -L 7 -E 7 -S 7

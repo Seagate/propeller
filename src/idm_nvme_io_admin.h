@@ -111,7 +111,7 @@ struct nvme_id_ctrl {
     uint16_t            crdt3;
     uint8_t             reservedBytes239_134[106];
     uint8_t             nvmManagement[16];
-    //Admin command set attribues & optional controller capabilities
+    //Admin command set attributes & optional controller capabilities
     uint16_t            oacs;
     uint8_t             acl;
     uint8_t             aerl;

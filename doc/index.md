@@ -4,7 +4,7 @@ Propeller Documentation
 Design document
 ---------------
 
-For detailed design, please refer the [design document](Proposal%20for%20IDM%20Lock%20Manager.docx).
+For detailed design, please refer to the [design document](Proposal%20for%20IDM%20Lock%20Manager.docx).
 
 Coding style
 ------------
